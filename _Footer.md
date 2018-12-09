@@ -1,1 +1,1 @@
-Sample footer
+The Wiki is currently in progress of creation and filling, so its content can be changed drastically later on.
