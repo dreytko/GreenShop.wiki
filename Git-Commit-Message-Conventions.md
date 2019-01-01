@@ -1,5 +1,7 @@
 These rules were written by Chris Beams. You can find a more detailed article [here](https://chris.beams.io/posts/git-commit/). The rules are provided in Wiki for better usability throughout the Github repository.
 
+[Example of Commit Message (read the rules first!)](#format-of-the-commit-message)
+
 # The seven rules of a great Git commit message
 
 1. [Separate subject from the body with a blank line](#1-separate-subject-from-body-with-a-blank-line)
@@ -239,3 +241,47 @@ Take a look at the [full diff](https://github.com/bitcoin/bitcoin/commit/eb0b56b
 In most cases, you can leave out details about how a change has been made. Code is generally self-explanatory in this regard (and if the code is so complex that it needs to be explained in prose, that’s what source comments are for). Just focus on making clear the reasons why you made the change in the first place—the way things worked before the change (and what was wrong with that), the way they work now, and why you decided to solve it the way you did.
 
 The future maintainer that thanks you may be yourself!
+
+Format of the commit message
+----------------------------
+```
+<type>(<scope>): <subject>
+<BLANK LINE>
+<body>
+<BLANK LINE>
+<footer>
+```
+
+Any line of the commit message cannot be longer 72 characters! This allows the message to be easier to read on github as well as in various git tools.
+
+### Subject line        
+Subject line contains succinct description of the change.
+
+#### Allowed `<type>`
+* feat (feature)
+* fix (bug fix)
+* docs (documentation)
+* style (formatting, missing semi colons, …)
+* refactor
+* test (when adding missing tests)
+* chore (maintain)
+
+#### Allowed `<scope>`
+Scope could be anything specifying place of the commit change. I suggest using project name, for example, Common, UnitTests, Catalog, etc...
+
+#### Message example:
+```
+chore(Catalog): Move variables from launchSettings to appsettings
+
+For the sake of privacy and non-disclosure of contributor-specific
+details, moved variable to appsettings, that are different for each
+environment.
+These variables will be store in appsettings.{environmentName}.json
+Possible {environmentName} values:
+- development
+- staging
+- production
+
+Environment-specific appsettings added to the .gitignore.
+They will not be stored in source control repository.
+```
