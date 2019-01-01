@@ -5,6 +5,7 @@ Welcome to the GreenShop wiki!
 ## Rules and conventions
 * [Branch naming conventions](https://github.com/Bledhard/GreenShop/wiki/Branch-naming-conventions)
 * [Unit Tests Conventions](https://github.com/Bledhard/GreenShop/wiki/Unit-Tests-Conventions)
+* [Git Commit Message Conventions](https://github.com/Bledhard/GreenShop/wiki/Git-Commit-Message-Conventions)
 
 ## Development Guides
 * [Interaction with SQL Database via BaseSqlContext and Dapper](https://github.com/Bledhard/GreenShop/wiki/Interaction-with-SQL-Database-via-BaseSqlContext-and-Dapper)
