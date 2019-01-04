@@ -34,7 +34,7 @@ This SqlContext should be then registered as a dependency in Dependency Injector
 services.AddSingleton<ISqlContext, SqlContext>();
 ```
 
-And here's an example of **Dapper** and **SampleSqlContext** usage:
+And here's an example of **Dapper** and **SqlContext** usage:
 ```csharp
 public class SqlProducts : ISqlDataAccessor<Product>
 {
