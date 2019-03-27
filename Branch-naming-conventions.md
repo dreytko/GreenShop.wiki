@@ -9,3 +9,4 @@ For the sake of standardization, we are using these conventions in branch names:
   > **NOTA BENE**: tests should be made in service branches, testing every new or changed method. This label is only for work with the test project (like dependencies, migrations, etc).
 * **devops** - different enhancement, related to the configuration of the project, like CI, DB maintenance, writing configs, etc.
 * **hotfix** - for bugfixes.
+* **refactor** - for refactoring, that couldn't be referred to any type above.
